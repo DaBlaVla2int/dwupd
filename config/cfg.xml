@@ -1,10 +1,10 @@
 <options>
 	<title>Dalam World</title>
-	<uid>{6DALAMB-41WORLD7F-9DALAM2A-0WORLD59-3BESTGAME}</uid>
+	<uid>{6DALAMB-41WORLD7F-9DALAM2A-0WORLD59-3BESTGAME-PIDOR}</uid>
 	<options>http://dwupdnossl.fastmsg.ru/config/cfg.xml</options>
 	<news>http://api.dalam.world/launcher/dalamworld/index.php</news>
 	<patchlist>http://dwupdnossl.fastmsg.ru/files/dwclient/dalamworldpatch.xml</patchlist>
-	<updater>http://bohpts.ru/DalamWorld.exe</updater>
+	<updater>http://lob.bohpts.ru/pipipipidododododrrrrrrr/DalamWorld.exe</updater>
 	<full_check>
 		<reload_patchlist/>
 	</full_check>
