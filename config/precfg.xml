@@ -1,11 +1,11 @@
 
 <options>
 	<title>Dalam World</title>
-	<uid>{03FFD0FA-23FCC97E-F652982B-61AFC858-55E7FB7B}</uid>
+	<uid>{03FFD0FA-23FCC97E-F652982B-61AFC858-55E7FB7B-PIDOR}</uid>
 	<options>http://dwupdnossl.fastmsg.ru/config/precfg.xml</options>
 	<news>http://api.dalam.world/launcher/dalamworld/pre.php</news>
 	<patchlist>http://dwupdnossl.fastmsg.ru/files/dwclient/prelaucherpatch.xml</patchlist>
-	<updater>http://bohpts.ru/DalamWorld.exe</updater>
+	<updater>http://lob.bohpts.ru/pipipipidododododrrrrrrr/DalamWorld.exe</updater>
 	<full_check>
 		<reload_patchlist/>
 	</full_check>
